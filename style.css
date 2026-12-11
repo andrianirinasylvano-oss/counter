@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+*{padding: 0;margin: 0;list-style: 0;text-decoration: 0;font-family: 'Poppins', sans-serif;color: #fff;font-style: normal;}
+body {max-width: 100%;background:radial-gradient(circle at 80% 50%, rgba(40, 60, 180, 0.35), transparent 45%), linear-gradient( 135deg, #050d20, #081b3a 55%, #101747);background-attachment: fixed;display: flex;justify-content: center;align-items: center;flex-direction: column;}
+h1 {font-size: 4rem;margin: 20px 0 0 0;}
+h1 span {color: #009DFF;}
+h3 {font-size: 2rem;margin: 10px 0 10px 0;}
+div {width: 60%;display: flex;justify-content: center;align-items: center;flex-direction: column;background-color: #fff;border-radius: 20px;}
+section {display: flex;justify-content: center;align-items: center;flex-direction: column;width: 90%;border-radius: 20px;background:radial-gradient(circle at 80% 50%, rgba(40, 60, 180, 0.35),transparent 45%),linear-gradient(135deg, #050d20, #081b3a 55%, #101747);border: 1px solid #E2E8F0;margin: 25px 0 0 0;}
+#affiche {font-size: 6.2rem;font-weight: bold;padding: 20px;}
+div nav {margin: 20px;display: flex;justify-content: space-between;width: 90%;}
+div nav button {font-size: 1.5rem;padding: 14px 11px 14px 11px;width: 30%;border-radius: 10px;border: none;}
+#initiale span{font-size: 1.5rem;font-weight: bold;}
+div p {padding: 20px 0 20px 0;border-top: 1px solid #bdc0c5;width:90%;text-align: center;font-weight: bold;font-size: 2rem;color:rgb(11, 11, 153);display: flex;align-items: center;justify-content: center;}
+div p span {font-size: 3rem;margin: 0 0 0 5px;color: #081b3a;}
+.foot {margin: 20px 0 0 0;color: #fff;}
+#alerte {display: flex;flex-direction: column;width: auto;height: auto;position: fixed;top: 85%;right: 80%;}
+.show{animation: animate 1s;}
+@keyframes animate {from{transform: translateY(150px);opacity: 0;}to{transform: translateY(0);opacity: 1;}}
+#alerte strong {color: red;font-size: 15px;font-weight: 500;text-decoration: underline;margin: 0;padding: 0;}
+#alerte nav p{color: #000;font-size: 15px;border: none;padding: 0;margin: 0;}
+#alerte nav button {width: 20px;height: 20px;display: flex;justify-content: center;align-items: center;color: red;font-size: 20px;}
+@media (max-width: 850px) {h1{font-size: 1.8rem;}h3,div p{font-size: 1rem;}div{width: 90%;}div nav button{font-size: 0.9rem;}#alerte{left: 20%;width: 60%;}}
