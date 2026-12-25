@@ -2,9 +2,9 @@
 
 *{padding: 0;margin: 0;list-style: 0;text-decoration: 0;font-family: 'Poppins', sans-serif;color: #fff;font-style: normal;}
 body {max-width: 100%;background:radial-gradient(circle at 80% 50%, rgba(40, 60, 180, 0.35), transparent 45%), linear-gradient( 135deg, #050d20, #081b3a 55%, #101747);background-attachment: fixed;display: flex;justify-content: center;align-items: center;flex-direction: column;}
-h1 {font-size: 3.5rem;margin: 10px 0 0 0;}
+h1 {font-size: 3rem;margin: 5px 0 0 0;}
 h1 span {color: #009DFF;}
-h3 {font-size: 1.5rem;margin: 6px 0 6px 0;}
+h3 {font-size: 1.3rem;margin: 5px 0 5px 0;}
 div {width: 60%;display: flex;justify-content: center;align-items: center;flex-direction: column;background-color: #fff;border-radius: 20px;}
 section {display: flex;justify-content: center;align-items: center;flex-direction: column;width: 90%;border-radius: 20px;background:radial-gradient(circle at 80% 50%, rgba(40, 60, 180, 0.35),transparent 45%),linear-gradient(135deg, #050d20, #081b3a 55%, #101747);border: 1px solid #E2E8F0;margin: 25px 0 0 0;}
 #affiche {font-size: 6.2rem;font-weight: bold;padding: 20px;}
